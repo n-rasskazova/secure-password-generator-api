@@ -1,0 +1,37 @@
+# Git
+.git/
+.github/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Переменные окружения
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Тесты
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Документация
+*.md
+!README.md
+
+# Логи
+*.log
