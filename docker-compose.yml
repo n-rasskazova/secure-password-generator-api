@@ -1,0 +1,16 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    
+    image: password-api:latest
+    container_name: password-api
+    
+    ports:
+      - "8000:8000"
+    
+    env_file:
+      - .env
+    
+    restart: unless-stopped
