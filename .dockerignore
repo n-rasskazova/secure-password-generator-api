@@ -35,3 +35,6 @@ htmlcov/
 
 # Логи
 *.log
+
+# Скриншоты и документация
+docs/screenshots/
