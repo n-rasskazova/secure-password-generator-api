@@ -1,13 +1,5 @@
-fastapi==0.104.1
-uvicorn==0.24.0
-pydantic==2.5.2
-python-dotenv==1.0.0
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.10.4
+python-dotenv==1.0.1
 zxcvbn==4.4.28
-
-
-
- #fastapi — фреймворк для создания API
- #uvicorn — сервер для запуска FastAPI
- #pydantic — валидация данных
- #python-dotenv — загрузка переменных из .env файла
- #zxcvbn — библиотека для проверки стойкости паролей (используется Dropbox)
