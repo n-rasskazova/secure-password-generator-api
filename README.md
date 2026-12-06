@@ -129,7 +129,7 @@ Swagger UI:
 
 Безопасность контейнера — non-root пользователь, размер образа, логи:
 
-![Docker security](docs/screenshots/05_docker_security_checks.png)
+![Docker security](docs/screenshots/05_docker_security_checks.png.png)
 
 ## CI/CD
 
@@ -144,19 +144,19 @@ Swagger UI:
 
 Первый запуск — 1 CRITICAL в `anyio 3.7.1` и 3 HIGH в `starlette 0.27.0`:
 
-![Initial](docs/screenshots/06_trivy_initial_red.png)
+![Initial](docs/screenshots/06_trivy_initial_red.png.png)
 
 Детальный отчёт:
 
-![Vulnerabilities](docs/screenshots/07_trivy_vulnerabilities_found.png)
+![Vulnerabilities](docs/screenshots/07_trivy_vulnerabilities_found.png.png)
 
 После обновления зависимостей (`fastapi` 0.104.1 → 0.115.6, `uvicorn` 0.24.0 → 0.34.0, `pydantic` 2.5.2 → 2.10.4) CRITICAL закрыт:
 
-![After update](docs/screenshots/08_trivy_after_dependency_update.png)
+![After update](docs/screenshots/08_trivy_after_dependency_update.png.png)
 
 HIGH в starlette остались — для их закрытия нужен мажорный апдейт до 0.49.1, который может сломать совместимость с FastAPI 0.115.6. В учебном проекте без полного набора интеграционных тестов порог снижен до CRITICAL:
 
-![Final](docs/screenshots/09_trivy_final_green.png)
+![Final](docs/screenshots/09_trivy_final_green.png.png)
 
 ## Что я узнала
 
